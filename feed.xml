@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>duggl</title>
+    <link>https://www.quietasterisk.com/</link>
+    <description>Writing that slows thinking just enough to notice what uncertainty is trying to teach us</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 19 Dec 2026 23:36:28 +0000</lastBuildDate>
+    <atom:link href="https://www.quietasterisk.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Friday I Keep Rehearsing</title>
+      <link>https://www.quietasterisk.com/the-friday-i-keep-rehearsing.html</link>
+      <guid isPermaLink="true">https://www.quietasterisk.com/the-friday-i-keep-rehearsing.html</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Perception, Patterns &amp; Illusion</category>
+      <dc:creator>Subu</dc:creator>
+      <description>My real Friday night is quiet and good, but I keep trading it for an invented one, and the trade says more about the audience I imagine than about the evening</description>
+    </item>
+    <item>
+      <title>Who Would Cry?</title>
+      <link>https://www.quietasterisk.com/who-would-cry.html</link>
+      <guid isPermaLink="true">https://www.quietasterisk.com/who-would-cry.html</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Self-Awareness &amp; EQ</category>
+      <dc:creator>Subu</dc:creator>
+      <description>We measure a life by what it produced, but the question that survives death is who would notice we were gone.</description>
+    </item>
+    <item>
+      <title>The Left AirPod Never Fully Recovers</title>
+      <link>https://www.quietasterisk.com/left-airpod-never-fully-recovers.html</link>
+      <guid isPermaLink="true">https://www.quietasterisk.com/left-airpod-never-fully-recovers.html</guid>
+      <pubDate>Sat, 15 Aug 2026 00:00:00 +0000</pubDate>
+      <category>Self-Awareness &amp; EQ</category>
+      <dc:creator>Subu</dc:creator>
+      <description>A broken AirPod that never fully repairs becomes the only honest metaphor I have for what&#39;s left of a marriage that ended without me noticing when.</description>
+    </item>
+    <item>
+      <title>Mom</title>
+      <link>https://www.quietasterisk.com/mom.html</link>
+      <guid isPermaLink="true">https://www.quietasterisk.com/mom.html</guid>
+      <pubDate>Fri, 19 Aug 2022 00:00:00 +0000</pubDate>
+      <category>Love, Loss &amp; Family</category>
+      <dc:creator>Subu</dc:creator>
+      <description>I watched the flames take my mother, and somehow, in that moment, I finally felt at peace.</description>
+    </item>
+    <item>
+      <title>Appa, The Voice That Echoes Through Time</title>
+      <link>https://www.quietasterisk.com/appa-the-voice-that-echoes-through-time.html</link>
+      <guid isPermaLink="true">https://www.quietasterisk.com/appa-the-voice-that-echoes-through-time.html</guid>
+      <pubDate>Sun, 05 Sep 2021 00:00:00 +0000</pubDate>
+      <category>Love, Loss &amp; Family</category>
+      <dc:creator>Subu</dc:creator>
+      <description>My son calling out &#34;Appa&#34; stopped me cold and pulled my own father right back into the room.</description>
+    </item>
+    <item>
+      <title>Caught Between Two Worlds</title>
+      <link>https://www.quietasterisk.com/caught-between-two-worlds.html</link>
+      <guid isPermaLink="true">https://www.quietasterisk.com/caught-between-two-worlds.html</guid>
+      <pubDate>Thu, 24 Aug 2000 00:00:00 +0000</pubDate>
+      <category>Authenticity &amp; Vulnerability</category>
+      <dc:creator>Subu</dc:creator>
+      <description>Watching the sunset, I found myself asking, again, whether it&#39;s finally time to move back.</description>
+    </item>
+  </channel>
+</rss>
