@@ -8,12 +8,12 @@ venv/
 env/
 
 # Compiled website output (change to your output folder name)
-dist/
-output/
+dist/.
+output/.
 
 # writing file both draft and published
-writing/
-tools/
+writing/.
+tools/.
 
 
 # System and editor files
