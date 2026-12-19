@@ -1,0 +1,72 @@
+[
+  {
+    "title": "The Quiet Asterisk",
+    "description": "A meditation on probability and everyday resilience, reframing uncertainty as something to live with — not conquer.",
+    "image": "the_quiet_asterisk.jpg",
+    "linkDescription": "Buy on Amazon",
+    "link": "https://www.amazon.com/Quiet-Asterisk-Chance-Patience-Keeping-ebook/dp/B0GPLJCMXH",
+    "video_id": "HT-PeIHZtSo"
+  },
+
+  {
+    "title": "Life is Happenning",
+    "description": "A meditation on probability and everyday resilience, reframing uncertainty as something to live with — not conquer.",
+    "image": "",
+    "linkDescription": "Buy on Amazon",
+    "link": "https://www.amazon.com/Quiet-Asterisk-Chance-Patience-Keeping-ebook/dp/B0GPLJCMXH",
+    "video_id": "HT-PeIHZtSo"
+  },
+
+
+  {
+    "title": "Space Between Knowing",
+    "description": "A reflective look at thoughts, uncertainty, and outcomes we don't fully control — and how peace comes from changing our relationship to chance.",
+    "image": "space_between_knowing.jpg",
+    "linkDescription": "Buy on Amazon",
+    "link": "https://www.amazon.com/Space-Between-Knowing-Subu-Sangameswar-ebook/dp/B0GHZMSKY5",
+    "video_id": "n0L9BYM3Oqo"
+  },
+  
+  {
+    "title": "AI Unleashed: An Executive's Roadmap to Unleashing Innovation",
+    "description": "A high-level primer on AI and ML for executives and managers — a simple framework for building the business case and planning effective implementation.",
+    "image": "ai_unleashed.jpg",
+    "linkDescription": "Download Free PDF",
+    "link": "downloads/AI Unleashed - An Executive’s Roadmap to Unleashing Innovation.pdf"
+  },
+  {
+    "title": "Understanding AI and Digital Technology: An Introduction",
+    "description": "A fascinating journey through the evolution of computing, the rise of AI, and the quantum computing possibilities just over the horizon.",
+    "image": "understanding_ai.jpg",
+    "linkDescription": "Buy on Amazon",
+    "link": "https://www.amazon.com/Understanding-AI-Digital-Technology-Introduction-ebook/dp/B0F3W4CKFY/"
+  },
+  {
+    "title": "Funny Money",
+    "description": "What they don't teach you about money in high school. Born from real conversations between a tech-executive father and his teenage son, it turns compound interest, biases, and financial statements into everyday, bite-sized lessons.",
+    "image": "funny_money.jpg",
+    "linkDescription": "Buy on Amazon",
+    "link": "https://www.amazon.com/dp/B0H8MJP1KH"
+  },
+  {
+    "title": "Cloud Computing – An Introduction",
+    "description": "A quick introduction to cloud computing, with a framework to make the transition smooth and painless for businesses of any size.",
+    "image": "cloud.jpg",
+    "linkDescription": "Download Free PDF",
+    "link": "downloads/Cloud_Computing_An_Introduction.pdf"
+  },
+  {
+    "title": "Tableau - An Introduction",
+    "description": "A friendly introduction to Tableau — connecting to data sources and building analyses, visualizations, and dashboards.",
+    "image": "tableau_an_introduction.jpg",
+    "linkDescription": "Not Available",
+    "link": ""
+  },
+  {
+    "title": "Big Data - An Introduction",
+    "description": "A quick introduction to Big Data — what the phrase actually means and the technologies behind it.",
+    "image": "big_data_an_introduction.jpg",
+    "linkDescription": "Not Available",
+    "link": ""
+  }
+]

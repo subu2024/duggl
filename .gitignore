@@ -1,0 +1,22 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Compiled website output (change to your output folder name)
+dist/
+output/
+
+# writing file both draft and published
+writing/
+tools/
+
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
