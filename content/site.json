@@ -1,18 +1,18 @@
 {
   "title": "duggl",
   "tagline": "Writing that slows thinking just enough to notice what uncertainty is trying to teach us",
-  "url": "https://www.quietasterisk.com",
+  "url": "https://www.duggl.com",
   "language": "en",
   "author": "Subu",
-  "email": "hello@quietasterisk.com",
-  "copyright": "© 2026 Original writing. All rights reserved. Contact [hello@quietasterisk.com] before reusing any material.",
+  "email": "hello@duggl.com",
+  "copyright": "© 2026 Original writing. All rights reserved. Contact [hello@duggl.com] before reusing any material.",
   "logo": "logo.png",
   "analytics_id": "G-H4FF5RJXE7",
   "theme": "bold",
 
   "social": [
-    {"label": "YouTube", "icon": "youtube", "url": "https://www.youtube.com/@quietasterisk"},
-    {"label": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/quiet.asterisk/"}
+    {"label": "YouTube", "icon": "youtube", "url": "https://www.youtube.com/@duggl"},
+    {"label": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/duggl/"}
   ],
 
   "newsletter": {
