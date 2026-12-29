@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.quietasterisk.com/sitemap.xml
+Sitemap: https://www.duggl.com/sitemap.xml
